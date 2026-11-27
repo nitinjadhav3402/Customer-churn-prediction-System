@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Model artifacts & large datasets
+models/*.joblib
+models/*.pkl
+models/*.json
+!models/.gitkeep
+data/*.csv
+data/*.xlsx
+data/*.xls
+!data/.gitkeep
+exports/*.csv
+exports/*.xlsx
+!exports/.gitkeep
+reports/*.pdf
+reports/*.html
+!reports/.gitkeep
+
+# Logs & testing
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
